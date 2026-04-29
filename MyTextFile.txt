@@ -1,1 +1,446 @@
 Hello
+
+
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\Deekshita> git --version
+git version 2.54.0.windows.1
+PS C:\Users\Deekshita> Cd .\OneDrive\Desktop\
+Cd : Cannot find path 'C:\Users\Deekshita\OneDrive\Desktop\' because it does not exist.
+At line:1 char:1
++ Cd .\OneDrive\Desktop\
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Deekshita\OneDrive\Desktop\:String) [Set-Location], ItemNotFou
+   ndException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+PS C:\Users\Deekshita> ls
+
+
+    Directory: C:\Users\Deekshita
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/17/2026   2:25 PM                .anaconda
+d-----         4/17/2026   2:48 PM                .conda
+d-----          3/9/2026   8:47 AM                .continuum
+d-----         2/18/2026  11:19 AM                .copilot
+d-----         9/25/2025   9:44 AM                .eclipse
+d-----         4/17/2026   1:38 PM                .ipynb_checkpoints
+d-----          4/7/2026   2:13 PM                .ipython
+d-----         3/12/2026   8:42 AM                .jupyter
+d-----         3/12/2026   8:46 AM                .local
+d-----         3/13/2026   8:58 AM                .matplotlib
+d-----         4/28/2026   9:39 AM                .p2
+d-----         11/7/2025   2:02 PM                .thumbnails
+d-----          1/5/2026  12:38 PM                .vscode
+d-----         1/19/2026   8:44 AM                anaconda
+d-----         3/12/2026   8:40 AM                anaconda3
+d-----         3/12/2026   8:42 AM                anaconda_projects
+d-r---         6/12/2025   3:34 PM                Contacts
+d-----          4/7/2026  10:36 AM                Documents
+d-r---         4/28/2026  11:17 AM                Downloads
+d-----         9/26/2025  11:38 AM                eclipse
+d-----         4/10/2026   9:51 AM                eclipse-workspace
+d-r---         6/12/2025   3:34 PM                Favorites
+d-r---         6/12/2025   3:34 PM                Links
+d-r---         6/12/2025   3:34 PM                Music
+d-r---         3/18/2026   3:22 PM                OneDrive
+dar--l         4/28/2026  11:13 AM                OneDrive - Office 365
+d-----         6/12/2025  11:00 AM                Roaming
+d-r---         6/12/2025   3:34 PM                Saved Games
+d-r---         6/12/2025   3:45 PM                Searches
+d-r---         8/21/2025  11:29 AM                Videos
+-a----         3/13/2026   9:03 AM           2282  Untitled1.ipynb
+-a----         4/28/2026  11:27 AM             18 .bash_history
+-a----         3/26/2026   2:24 PM         208766 city_image.png
+-a----         3/26/2026   2:37 PM           9415 city_image1.png
+-a----         4/13/2026   2:58 PM            656 DataCleaing(HMV)13-4.ipynb
+-a----         4/13/2026   2:10 PM          17109 intro.ipynb
+-a----         4/17/2026   2:19 PM          21919 retail(2)17-4.ipynb
+-a----         4/17/2026   1:35 PM         609793 retail_data (2).csv
+-a----         4/13/2026   2:32 PM         609793 retail_data.csv
+-a----         4/13/2026   2:36 PM            337 Untitled.ipynb
+-a----         4/13/2026   2:40 PM           1047 Untitled1.ipynb
+-a----         4/13/2026   2:56 PM             72 Untitled10.ipynb
+-a----         3/12/2026   9:05 AM           6598 Untitled2.ipynb
+-a----         3/13/2026   9:06 AM         171955 Untitled3.ipynb
+-a----         3/16/2026  11:14 AM           2403 Untitled4.ipynb
+-a----         3/26/2026   2:29 PM         672880 Untitled5.ipynb
+-a----         3/26/2026   2:39 PM         479862 Untitled6.ipynb
+-a----          4/7/2026   9:41 AM           1641 Untitled7.ipynb
+-a----          4/7/2026   9:46 AM           2025 Untitled8.ipynb
+-a----          4/7/2026   2:55 PM           3200 Untitled9.ipynb
+-a----         3/16/2026  11:18 AM         103398 WhatsApp Image 2026-03-13 at 12.54.54 AM.jpeg
+
+
+PS C:\Users\Deekshita>
+PS C:\Users\Deekshita> cd .\OneDrive\
+PS C:\Users\Deekshita\OneDrive> ls
+
+
+    Directory: C:\Users\Deekshita\OneDrive
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         3/18/2026   3:22 PM         177704 mooc.jpg
+
+
+PS C:\Users\Deekshita\OneDrive> cd ..
+PS C:\Users\Deekshita> cd ..
+PS C:\Users> ls
+
+
+    Directory: C:\Users
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         6/12/2025   3:17 PM                Admin
+d-----         4/28/2026  11:27 AM                Deekshita
+d-r---         6/13/2025   3:58 AM                Public
+
+
+PS C:\Users> cd .\Admin\
+PS C:\Users\Admin> ls
+ls : Access to the path 'C:\Users\Admin' is denied.
+At line:1 char:1
++ ls
++ ~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\Admin:String) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+
+PS C:\Users\Admin> cd ..
+PS C:\Users> ls
+
+
+    Directory: C:\Users
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         6/12/2025   3:17 PM                Admin
+d-----         4/28/2026  11:27 AM                Deekshita
+d-r---         6/13/2025   3:58 AM                Public
+
+
+PS C:\Users> cd .\Deekshita\
+PS C:\Users\Deekshita> ls
+
+
+    Directory: C:\Users\Deekshita
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/17/2026   2:25 PM                .anaconda
+d-----         4/17/2026   2:48 PM                .conda
+d-----          3/9/2026   8:47 AM                .continuum
+d-----         2/18/2026  11:19 AM                .copilot
+d-----         9/25/2025   9:44 AM                .eclipse
+d-----         4/17/2026   1:38 PM                .ipynb_checkpoints
+d-----          4/7/2026   2:13 PM                .ipython
+d-----         3/12/2026   8:42 AM                .jupyter
+d-----         3/12/2026   8:46 AM                .local
+d-----         3/13/2026   8:58 AM                .matplotlib
+d-----         4/28/2026   9:39 AM                .p2
+d-----         11/7/2025   2:02 PM                .thumbnails
+d-----          1/5/2026  12:38 PM                .vscode
+d-----         1/19/2026   8:44 AM                anaconda
+d-----         3/12/2026   8:40 AM                anaconda3
+d-----         3/12/2026   8:42 AM                anaconda_projects
+d-r---         6/12/2025   3:34 PM                Contacts
+d-----          4/7/2026  10:36 AM                Documents
+d-r---         4/28/2026  11:17 AM                Downloads
+d-----         9/26/2025  11:38 AM                eclipse
+d-----         4/10/2026   9:51 AM                eclipse-workspace
+d-r---         6/12/2025   3:34 PM                Favorites
+d-r---         6/12/2025   3:34 PM                Links
+d-r---         6/12/2025   3:34 PM                Music
+d-r---         3/18/2026   3:22 PM                OneDrive
+dar--l         4/28/2026  11:13 AM                OneDrive - Office 365
+d-----         6/12/2025  11:00 AM                Roaming
+d-r---         6/12/2025   3:34 PM                Saved Games
+d-r---         6/12/2025   3:45 PM                Searches
+d-r---         8/21/2025  11:29 AM                Videos
+-a----         3/13/2026   9:03 AM           2282  Untitled1.ipynb
+-a----         4/28/2026  11:27 AM             18 .bash_history
+-a----         3/26/2026   2:24 PM         208766 city_image.png
+-a----         3/26/2026   2:37 PM           9415 city_image1.png
+-a----         4/13/2026   2:58 PM            656 DataCleaing(HMV)13-4.ipynb
+-a----         4/13/2026   2:10 PM          17109 intro.ipynb
+-a----         4/17/2026   2:19 PM          21919 retail(2)17-4.ipynb
+-a----         4/17/2026   1:35 PM         609793 retail_data (2).csv
+-a----         4/13/2026   2:32 PM         609793 retail_data.csv
+-a----         4/13/2026   2:36 PM            337 Untitled.ipynb
+-a----         4/13/2026   2:40 PM           1047 Untitled1.ipynb
+-a----         4/13/2026   2:56 PM             72 Untitled10.ipynb
+-a----         3/12/2026   9:05 AM           6598 Untitled2.ipynb
+-a----         3/13/2026   9:06 AM         171955 Untitled3.ipynb
+-a----         3/16/2026  11:14 AM           2403 Untitled4.ipynb
+-a----         3/26/2026   2:29 PM         672880 Untitled5.ipynb
+-a----         3/26/2026   2:39 PM         479862 Untitled6.ipynb
+-a----          4/7/2026   9:41 AM           1641 Untitled7.ipynb
+-a----          4/7/2026   9:46 AM           2025 Untitled8.ipynb
+-a----          4/7/2026   2:55 PM           3200 Untitled9.ipynb
+-a----         3/16/2026  11:18 AM         103398 WhatsApp Image 2026-03-13 at 12.54.54 AM.jpeg
+
+
+PS C:\Users\Deekshita> ls
+
+
+    Directory: C:\Users\Deekshita
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/17/2026   2:25 PM                .anaconda
+d-----         4/17/2026   2:48 PM                .conda
+d-----          3/9/2026   8:47 AM                .continuum
+d-----         2/18/2026  11:19 AM                .copilot
+d-----         9/25/2025   9:44 AM                .eclipse
+d-----         4/17/2026   1:38 PM                .ipynb_checkpoints
+d-----          4/7/2026   2:13 PM                .ipython
+d-----         3/12/2026   8:42 AM                .jupyter
+d-----         3/12/2026   8:46 AM                .local
+d-----         3/13/2026   8:58 AM                .matplotlib
+d-----         4/28/2026   9:39 AM                .p2
+d-----         11/7/2025   2:02 PM                .thumbnails
+d-----          1/5/2026  12:38 PM                .vscode
+d-----         1/19/2026   8:44 AM                anaconda
+d-----         3/12/2026   8:40 AM                anaconda3
+d-----         3/12/2026   8:42 AM                anaconda_projects
+d-r---         6/12/2025   3:34 PM                Contacts
+d-----          4/7/2026  10:36 AM                Documents
+d-r---         4/28/2026  11:17 AM                Downloads
+d-----         9/26/2025  11:38 AM                eclipse
+d-----         4/10/2026   9:51 AM                eclipse-workspace
+d-r---         6/12/2025   3:34 PM                Favorites
+d-r---         6/12/2025   3:34 PM                Links
+d-r---         6/12/2025   3:34 PM                Music
+d-r---         3/18/2026   3:22 PM                OneDrive
+dar--l         4/28/2026  11:13 AM                OneDrive - Office 365
+d-----         6/12/2025  11:00 AM                Roaming
+d-r---         6/12/2025   3:34 PM                Saved Games
+d-r---         6/12/2025   3:45 PM                Searches
+d-r---         8/21/2025  11:29 AM                Videos
+-a----         3/13/2026   9:03 AM           2282  Untitled1.ipynb
+-a----         4/28/2026  11:27 AM             18 .bash_history
+-a----         3/26/2026   2:24 PM         208766 city_image.png
+-a----         3/26/2026   2:37 PM           9415 city_image1.png
+-a----         4/13/2026   2:58 PM            656 DataCleaing(HMV)13-4.ipynb
+-a----         4/13/2026   2:10 PM          17109 intro.ipynb
+-a----         4/17/2026   2:19 PM          21919 retail(2)17-4.ipynb
+-a----         4/17/2026   1:35 PM         609793 retail_data (2).csv
+-a----         4/13/2026   2:32 PM         609793 retail_data.csv
+-a----         4/13/2026   2:36 PM            337 Untitled.ipynb
+-a----         4/13/2026   2:40 PM           1047 Untitled1.ipynb
+-a----         4/13/2026   2:56 PM             72 Untitled10.ipynb
+-a----         3/12/2026   9:05 AM           6598 Untitled2.ipynb
+-a----         3/13/2026   9:06 AM         171955 Untitled3.ipynb
+-a----         3/16/2026  11:14 AM           2403 Untitled4.ipynb
+-a----         3/26/2026   2:29 PM         672880 Untitled5.ipynb
+-a----         3/26/2026   2:39 PM         479862 Untitled6.ipynb
+-a----          4/7/2026   9:41 AM           1641 Untitled7.ipynb
+-a----          4/7/2026   9:46 AM           2025 Untitled8.ipynb
+-a----          4/7/2026   2:55 PM           3200 Untitled9.ipynb
+-a----         3/16/2026  11:18 AM         103398 WhatsApp Image 2026-03-13 at 12.54.54 AM.jpeg
+
+
+PS C:\Users\Deekshita> cd .\Documents\
+PS C:\Users\Deekshita\Documents> ls
+PS C:\Users\Deekshita\Documents> mkdir GitTest9
+
+
+    Directory: C:\Users\Deekshita\Documents
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/28/2026  11:44 AM                GitTest9
+
+
+PS C:\Users\Deekshita\Documents> git init
+Initialized empty Git repository in C:/Users/Deekshita/Documents/.git/
+PS C:\Users\Deekshita\Documents> ls
+
+
+    Directory: C:\Users\Deekshita\Documents
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/28/2026  11:56 AM                GitTest9
+-a----         4/28/2026  11:59 AM             12 MY TEXT FILE.txt
+
+
+PS C:\Users\Deekshita\Documents> cd GitTest9
+PS C:\Users\Deekshita\Documents\GitTest9> git init
+Initialized empty Git repository in C:/Users/Deekshita/Documents/GitTest9/.git/
+PS C:\Users\Deekshita\Documents\GitTest9> git add .
+PS C:\Users\Deekshita\Documents\GitTest9> git commit -m "Initial Commit"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Deekshita@dmdltp.(none)')
+PS C:\Users\Deekshita\Documents\GitTest9>   git config --global user.email "you@example.com"
+PS C:\Users\Deekshita\Documents\GitTest9>   git config --global user.email "you@example.com"
+PS C:\Users\Deekshita\Documents\GitTest9> git config --global user.email "dmdeekshita@gmail.com"
+PS C:\Users\Deekshita\Documents\GitTest9> git config --global user.name "Deekshita"
+PS C:\Users\Deekshita\Documents\GitTest9> git branch -M main
+PS C:\Users\Deekshita\Documents\GitTest9> git remote add origin https://github.com/deekshita1522/GitTest9.git
+PS C:\Users\Deekshita\Documents\GitTest9> git push -u origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/deekshita1522/GitTest9.git'
+PS C:\Users\Deekshita\Documents\GitTest9> git branch
+PS C:\Users\Deekshita\Documents\GitTest9> cd GitTest9
+cd : Cannot find path 'C:\Users\Deekshita\Documents\GitTest9\GitTest9' because it does not exist.
+At line:1 char:1
++ cd GitTest9
++ ~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Deeksh...tTest9\GitTest9:String) [Set-Location], ItemNotFoundE
+   xception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+PS C:\Users\Deekshita\Documents\GitTest9> mkdir GitTest9
+
+
+    Directory: C:\Users\Deekshita\Documents\GitTest9
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/28/2026  12:34 PM                GitTest9
+
+
+PS C:\Users\Deekshita\Documents\GitTest9> cd GitTest9
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> git init
+Initialized empty Git repository in C:/Users/Deekshita/Documents/GitTest9/GitTest9/.git/
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> git add .
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> git commit -m "Initial Commit"
+On branch main
+
+Initial commit
+
+nothing to commit (create/copy files and use "git add" to track)
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> git branch -M main
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> cd GitTest9
+cd : Cannot find path 'C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9' because it does not exist.
+At line:1 char:1
++ cd GitTest9
++ ~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Deeksh...tTest9\GitTest9:String) [Set-Location], ItemNotFoundE
+   xception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> mkdir GitTest9
+
+
+    Directory: C:\Users\Deekshita\Documents\GitTest9\GitTest9
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/28/2026  12:39 PM                GitTest9
+
+
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9> cd GitTest9
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git add .
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git commit -m "Initial Commit"
+On branch main
+
+Initial commit
+
+nothing to commit (create/copy files and use "git add" to track)
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git init
+Initialized empty Git repository in C:/Users/Deekshita/Documents/GitTest9/GitTest9/GitTest9/.git/
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git add .
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git commit -m "Initial Commit"
+On branch main
+
+Initial commit
+
+nothing to commit (create/copy files and use "git add" to track)
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git branch -M main
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git remote add origin https://github.com/deekshita1522/GitTest9.git
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> git push -u origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/deekshita1522/GitTest9.git'
+PS C:\Users\Deekshita\Documents\GitTest9\GitTest9\GitTest9> cd ../..
+PS C:\Users\Deekshita\Documents\GitTest9> cd ..
+PS C:\Users\Deekshita\Documents> ls
+
+
+    Directory: C:\Users\Deekshita\Documents
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         4/28/2026  12:46 PM                GitTest9
+
+
+PS C:\Users\Deekshita\Documents> cd .\GitTest9\
+PS C:\Users\Deekshita\Documents\GitTest9> ls
+
+
+    Directory: C:\Users\Deekshita\Documents\GitTest9
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         4/28/2026  12:46 PM              5 MyTextFile.txt
+
+
+PS C:\Users\Deekshita\Documents\GitTest9> git init
+Initialized empty Git repository in C:/Users/Deekshita/Documents/GitTest9/.git/
+PS C:\Users\Deekshita\Documents\GitTest9> git add .
+PS C:\Users\Deekshita\Documents\GitTest9> git commit -m "Initial Commit"
+[main (root-commit) 5b65a38] Initial Commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 MyTextFile.txt
+PS C:\Users\Deekshita\Documents\GitTest9> git branch -M main
+PS C:\Users\Deekshita\Documents\GitTest9> git brnach
+git: 'brnach' is not a git command. See 'git --help'.
+
+The most similar command is
+        branch
+PS C:\Users\Deekshita\Documents\GitTest9> git branch
+* main
+PS C:\Users\Deekshita\Documents\GitTest9> git remote add origin https://github.com/deekshita1522/GitTest9.git
+PS C:\Users\Deekshita\Documents\GitTest9> git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 221 bytes | 110.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/deekshita1522/GitTest9.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\Deekshita\Documents\GitTest9> git push -u origin main
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
+PS C:\Users\Deekshita\Documents\GitTest9> doskey /history
+PS C:\Users\Deekshita\Documents\GitTest9> save
+save : The term 'save' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ save
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (save:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Deekshita\Documents\GitTest9>
